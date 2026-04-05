@@ -1,0 +1,5 @@
+{
+  "name": "CrispyCrunch - Finger Lickin' Fast Food",
+  "description": "Experience the boldest, crispiest fast food with CrispyCrunch. Order online for fast delivery and exclusive deals.",
+  "requestFramePermissions": ["geolocation"]
+}
